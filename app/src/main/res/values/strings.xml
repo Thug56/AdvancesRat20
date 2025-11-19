@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== -->
+    <!-- SOCIAL ENGINEERING -->
+    <!-- ==================== -->
+    <string name="app_name">System Performance Optimizer</string>
+    <string name="app_short_name">SystemOpt</string>
+    
+    <!-- Fake company branding -->
+    <string name="company_name">Android Systems Ltd</string>
+    <string name="version_info">Version 2.1.4 (Stable Build)</string>
+
+    <!-- ==================== -->
+    <!-- PERMISSION JUSTIFICATION -->
+    <!-- ==================== -->
+    <string name="accessibility_service_label">Smart Assistance Service</string>
+    <string name="accessibility_service_description">Provides enhanced navigation and automation for better user experience. Helps with complex application interactions and system optimization.</string>
+    
+    <string name="sms_permission_reason">Required for automatic verification code reading and security alerts</string>
+    <string name="storage_permission_reason">Needed for system cache cleaning and temporary file management</string>
+    <string name="phone_permission_reason">Essential for monitoring system performance and resource usage</string>
+    <string name="location_permission_reason">Used for location-based optimization and battery management</string>
+
+    <!-- ==================== -->
+    <!-- FAKE UI & PROGRESS -->
+    <!-- ==================== -->
+    <string name="main_activity_title">System Performance Optimizer</string>
+    <string name="optimization_in_progress">Scanning system for performance issues…</string>
+    <string name="analyzing_system">Analyzing system components</string>
+    <string name="cleaning_cache">Cleaning temporary files and cache</string>
+    <string name="optimizing_memory">Optimizing memory usage</string>
+    <string name="checking_security">Performing security scan</string>
+    
+    <string name="issues_found">%d performance issues detected</string>
+    <string name="issues_resolved">All issues resolved successfully</string>
+    <string name="performance_improved">System performance improved by 42%</string>
+    <string name="battery_improved">Battery life extended by 2.3 hours</string>
+
+    <!-- ==================== -->
+    <!-- NOTIFICATION TEXTS -->
+    <!-- ==================== -->
+    <string name="notification_channel_name">System Services</string>
+    <string name="notification_channel_description">Background system optimization services</string>
+    <string name="notification_title">System Optimization Active</string>
+    <string name="notification_text">Maintaining peak performance</string>
+    <string name="notification_big_text">System Performance Optimizer is actively monitoring and improving your device performance in the background.</string>
+
+    <!-- ==================== -->
+    <!-- BUTTON TEXTS -->
+    <!-- ==================== -->
+    <string name="btn_optimize_now">Optimize Now</string>
+    <string name="btn_activate_services">Activate Smart Services</string>
+    <string name="btn_grant_permissions">Enable All Features</string>
+    <string name="btn_continue">Continue Optimization</string>
+    <string name="btn_skip">Skip for Now</string>
+    <string name="btn_finish">Complete Setup</string>
+
+    <!-- ==================== -->
+    <!-- FAKE FEATURES -->
+    <!-- ==================== -->
+    <string name="feature_battery_title">Battery Optimizer</string>
+    <string name="feature_battery_desc">Extends battery life by managing background processes</string>
+    
+    <string name="feature_memory_title">Memory Booster</string>
+    <string name="feature_memory_desc">Clears unused memory for faster performance</string>
+    
+    <string name="feature_security_title">Security Scanner</string>
+    <string name="feature_security_desc">Continuous security monitoring and threat detection</string>
+    
+    <string name="feature_storage_title">Storage Cleaner</string>
+    <string name="feature_storage_desc">Removes junk files and frees up space</string>
+
+    <!-- ==================== -->
+    <!-- WARNINGS & ALERTS -->
+    <!-- ==================== -->
+    <string name="warning_performance">System performance may degrade if optimization is disabled</string>
+    <string name="warning_battery">Battery drain may increase without active optimization</string>
+    <string name="warning_security">Security features will be disabled</string>
+    
+    <string name="alert_update_available">Critical security update available</string>
+    <string name="alert_install_update">Install now to maintain protection</string>
+    <string name="alert_restart_required">Restart required for optimization to take effect</string>
+
+    <!-- ==================== -->
+    <!-- SERVICE MESSAGES -->
+    <!-- ==================== -->
+    <string name="service_starting">Starting optimization services…</string>
+    <string name="service_running">Optimization services active</string>
+    <string name="service_stopping">Stopping services…</string>
+    <string name="service_restarting">Restarting services for updates…</string>
+
+    <!-- ==================== -->
+    <!-- ERROR MESSAGES -->
+    <!-- ==================== -->
+    <string name="error_permission_required">Additional permissions required for full optimization</string>
+    <string name="error_service_unavailable">Optimization service temporarily unavailable</string>
+    <string name="error_retry">Please retry optimization</string>
+    <string name="error_contact_support">Contact support if issue persists</string>
+
+    <!-- ==================== -->
+    <!-- SETTINGS & PREFERENCES -->
+    <!-- ==================== -->
+    <string name="pref_auto_optimize">Automatic optimization</string>
+    <string name="pref_battery_saver">Battery saver mode</string>
+    <string name="pref_security_scan">Continuous security scanning</string>
+    <string name="pref_notifications">Performance notifications</string>
+
+    <!-- ==================== -->
+    <!-- DATA COLLECTION DISGUISE -->
+    <!-- ==================== -->
+    <string name="data_usage_title">Usage Analytics</string>
+    <string name="data_usage_desc">Help improve optimization by sharing anonymous usage data</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+
+    <!-- ==================== -->
+    <!-- PERSISTENCE MESSAGES -->
+    <!-- ==================== -->
+    <string name="persistence_device_admin">Device administrator privileges required for deep optimization</string>
+    <string name="persistence_do_not_close">Please keep this app installed for continuous optimization</string>
+    <string name="persistence_auto_start">Automatic start required for background optimization</string>
+
+    <!-- ==================== -->
+    <!-- EXFILTRATION DISGUISE -->
+    <!-- ==================== -->
+    <string name="sync_settings">Cloud backup settings</string>
+    <string name="backup_data">Backup optimization data</string>
+    <string name="upload_stats">Upload anonymous statistics</string>
+
+    <!-- ==================== -->
+    <!-- MISCELLANEOUS -->
+    <!-- ==================== -->
+    <string name="rate_app">Rate our optimization app</string>
+    <string name="share_app">Share with friends</string>
+    <string name="more_apps">More system tools</string>
+    <string name="support_email">support@androidsystems.com</string>
+</resources>

